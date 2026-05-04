@@ -1,0 +1,91 @@
+.dialogPaper {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.dialogBackdrop {
+  background: rgba(12, 16, 28, 0.28);
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
+}
+
+.glass {
+  width: 100%;
+  padding: 16px 28px 32px;
+  border-radius: 24px;
+  background: linear-gradient(
+    150deg,
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(206, 214, 255, 0.24) 45%,
+    rgba(176, 204, 255, 0.18) 100%
+  );
+  backdrop-filter: blur(26px) saturate(170%);
+  -webkit-backdrop-filter: blur(26px) saturate(170%);
+  border: none;
+  box-shadow: 0 18px 48px rgba(45, 34, 106, 0.25);
+}
+
+.tabs {
+  margin-bottom: 28px;
+  color: #fff;
+}
+
+.tabs button {
+  text-transform: none;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.formWrap {
+  display: block;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.submit {
+  margin-top: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  text-transform: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.submit:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+}
+
+.input :global(.MuiOutlinedInput-root) {
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.input :global(.MuiOutlinedInput-root fieldset) {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.input :global(.MuiOutlinedInput-root:hover fieldset) {
+  border-color: rgba(255, 255, 255, 0.9);
+}
+
+.input :global(.MuiOutlinedInput-root.Mui-focused fieldset) {
+  border-width: 1.5px;
+  border-color: rgba(255, 255, 255, 0.95);
+}
+
+.divider {
+  margin: 4px 0;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.hidden {
+  display: none;
+}

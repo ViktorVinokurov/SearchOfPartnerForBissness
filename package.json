@@ -1,0 +1,21 @@
+{
+  "name": "search-partner-for-business-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo for Search Partner for Business",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "npm run dev --workspace @search-partner/frontend",
+    "dev:backend": "npm run start:dev --workspace @search-partner/backend",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "type-check": "npm run type-check --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

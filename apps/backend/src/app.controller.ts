@@ -1,0 +1,14 @@
+import { Controller, Get, UseGuards } from '@nestjs/common';
+import type { HealthResponse } from '@search-partner/shared';
+import { AppService } from './app.service';
+import { AuthGuard } from './auth/auth.guard';
+
+@Controller('health')
+export class AppController {
+  constructor(private readonly appService: AppService) {}
+
+  @Get()
+  getHealth(): HealthResponse {
+    return this.appService.getHealth();
+  }
+}

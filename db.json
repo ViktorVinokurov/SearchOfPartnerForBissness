@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "firstname": "",
+      "id": 0,
+      "lastName": "",
+      "surname": "",
+      "roles": [],
+      "permissions": [],
+      "email": "",
+      "phone": "",
+      "dateBirth": ""
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "",
+      "show": "",
+      "create_date": ""
+    }
+  ],
+  "businesses": [
+    {
+      "id": 0,
+      "name": "",
+      "description": "",
+      "partner_id": 0,
+      "category_id": 0,
+      "user_id": 0,
+      "create_date": ""
+    }
+  ],
+  "chat": [
+    {
+      "id": 0,
+      "business_id": 0,
+      "user_id": 0,
+      "create_date": "",
+      "is_read": true
+    }
+  ]
+}
